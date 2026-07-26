@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dead Lucky | Bartending & Media Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,wght@0,400;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAV — shared across every page
+  ============================================ -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="./index.html" class="logo-mark">
+        <img src="./images/dead-lucky-logo.png" alt="Dead Lucky — Loaded Fate, Choose Wisely">
+      </a>
+      <nav class="links">
+        <div class="menu-panel">
+          <a href="index.html" class="current">Home</a>
+          <a href="./html/event-inquiry.html">Event Inquiry</a>
+          <!-- Not live yet — uncomment when the gallery page is built out
+          <a href="event-gallery.html">Event Gallery</a>
+          -->
+          <!-- Not live yet — uncomment when the about page is built out
+          <a href="about-us.html">About Us</a>
+          -->
+          <a href="./html/faqs.html">FAQs</a>
+        </div>
+      </nav>
+      <a class="nav-cta" href="./html/event-inquiry.html">Book Your Event</a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================
+       HERO
+  ============================================ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>DEAD<br><span>LUCKY</span></h1>
+        <p class="tagline">Bartending & Media Co. — we build the bar, pour the cocktails, and shoot the footage that makes people wish they'd been there.</p>
+        <div class="hero-ctas">
+          <a href="./html/event-inquiry.html" class="btn btn-primary">Start Your Event</a>
+          <a href="#services" class="btn btn-ghost">See Services</a>
+        </div>
+      </div>
+
+      <div class="hero-emblem">
+        <img src="./images/dead-lucky-logo.png" alt="Dead Lucky — Loaded Fate, Choose Wisely">
+      </div>
+    </div>
+  </section>
+
+  <!-- scrolling ticker band -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>BARTENDING</span><span class="dim">—</span>
+      <span>MEDIA</span><span class="dim">—</span>
+      <span>EVENTS</span><span class="dim">—</span>
+      <span>BARTENDING</span><span class="dim">—</span>
+      <span>MEDIA</span><span class="dim">—</span>
+      <span>EVENTS</span><span class="dim">—</span>
+      <span>BARTENDING</span><span class="dim">—</span>
+      <span>MEDIA</span><span class="dim">—</span>
+      <span>EVENTS</span><span class="dim">—</span>
+      <span>BARTENDING</span><span class="dim">—</span>
+      <span>MEDIA</span><span class="dim">—</span>
+      <span>EVENTS</span><span class="dim">—</span>
+    </div>
+  </div>
+
+  <!-- ============================================
+       CREDIBILITY STRIP
+       Edit these four lines to whatever is true for you —
+       these read as capability claims, not third-party awards.
+  ============================================ -->
+  <section class="credibility">
+    <div class="wrap credibility-grid">
+      <div class="credibility-item">Licensed &amp; Insured</div>
+      <div class="credibility-item">Bartending + Media, One Crew</div>
+      <div class="credibility-item">Custom Cocktail Menus</div>
+      <div class="credibility-item">Available To Travel</div>
+    </div>
+  </section>
+
+  <div class="divider"><div class="line"></div><div class="mark">✦ ✦ ✦</div><div class="line"></div></div>
+
+  <!-- ============================================
+       ABOUT — reused from earlier draft
+  ============================================ -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow">Who We Are</div>
+        <h2>One crew,<br>every angle.</h2>
+        <p>Dead Lucky started as a bar cart and a camera. We're a bartending crew and a media crew working off the same call sheet — so every event we pour is also an event we can capture. Weddings, corporate parties, brand launches, private nights that get out of hand in the best way.</p>
+      </div>
+      <div>
+        <div class="eyebrow">What We Bring</div>
+        <p>Licensed, insured, and built for events of every size — from a backyard engagement party to a full brand activation with a content crew on site.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SERVICES
+  ============================================ -->
+  <section id="services">
+    <div class="wrap">
+      <div class="eyebrow">The Lineup</div>
+      <h2 style="font-size:clamp(2.2rem,4vw,3.2rem); margin-bottom:40px;">Services</h2>
+
+      <div class="menu-list">
+        <div class="menu-item">
+          <span class="num">01</span>
+          <h3>Mobile Bartending</h3>
+          <p>Full bar builds, custom cocktail menus, licensed staff</p>
+        </div>
+        <div class="menu-item">
+          <span class="num">02</span>
+          <h3>Media & Content</h3>
+          <p>Event photography, videography, same-week social edits</p>
+        </div>
+        <div class="menu-item">
+          <span class="num">03</span>
+          <h3>Brand Activations</h3>
+          <p>Pop-up bar experiences built for brand launches & campaigns</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TESTIMONIALS
+       Placeholder cards — swap in real client quotes once you have them.
+  ============================================ -->
+  <section class="testimonial-section">
+    <div class="wrap">
+      <div class="eyebrow">What People Are Saying</div>
+      <h2 style="font-size:clamp(2.2rem,4vw,3.2rem);">The Word On The Street</h2>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p class="quote">Add your first client quote here — a line or two about how the night went.</p>
+          <p class="attribution">— Client Name, Event Type</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p class="quote">Add your second client quote here — real words from a real event land harder than anything we'd write for you.</p>
+          <p class="attribution">— Client Name, Event Type</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p class="quote">Add your third client quote here once you've got one worth bragging about.</p>
+          <p class="attribution">— Client Name, Event Type</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><div class="line"></div><div class="mark">✦ ✦ ✦</div><div class="line"></div></div>
+
+  <!-- ============================================
+       GALLERY TEASER / INSTAGRAM
+  ============================================ -->
+  <section id="gallery" class="gallery-section">
+    <div class="wrap">
+      <div class="gallery-head">
+        <div>
+          <div class="eyebrow">Behind The Bar</div>
+          <h2>Follow The Crew</h2>
+        </div>
+        <a class="ig-follow" href="https://www.instagram.com/deadluckyco/" target="_blank" rel="noopener">@deadluckyco on Instagram →</a>
+      </div>
+
+      <!-- Placeholder tiles: swap these for real event photos -->
+      <!-- <div class="gallery-grid">
+        <div class="tile"><span class="icon">📷</span>Event Photo</div>
+        
+        <div class="tile"><span class="icon">📷</span>Event Photo</div>
+        <div class="tile"><span class="icon">📷</span>Event Photo</div>
+        <div class="tile"><span class="icon">📷</span>Event Photo</div>
+        <div class="tile"><span class="icon">📷</span>Event Photo</div>
+        <div class="tile"><span class="icon">📷</span>Event Photo</div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ============================================
+       FOOTER — shared across every page
+  ============================================ -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img src="./images/dead-lucky-logo.png" alt="Dead Lucky — Loaded Fate, Choose Wisely">
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="./html/event-inquiry.html">Event Inquiry</a>
+          <!-- <a href="event-gallery.html">Event Gallery</a> -->
+          <!-- <a href="about-us.html">About Us</a> -->
+          <a href="./html/faqs.html">FAQs</a>
+          <a href="https://www.instagram.com/deadluckyco/" target="_blank" rel="noopener">Instagram</a>
+          <a href="mailto:hello@deadluckyco.com">hello@deadluckyco.com</a>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Dead Lucky. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="./js/menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Inquiry | Dead Lucky</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,wght@0,400;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAV — shared across every page
+  ============================================ -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="logo-mark">
+        <img src="../images/dead-lucky-logo.png" alt="Dead Lucky — Loaded Fate, Choose Wisely">
+      </a>
+ <nav class="links">
+  <div class="menu-panel">
+    <a href="../index.html">Home</a>
+    <a href="./event-inquiry.html">Event Inquiry</a>
+            <!-- <a href="event-gallery.html">Event Gallery</a> -->
+        <!-- <a href="about-us.html">About Us</a> -->
+    <a href="./faqs.html">FAQs</a>
+  </div>
+</nav>
+      <a class="nav-cta" href="#inquiry-form">Book Your Event</a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+  <span class="bar"></span>
+  <span class="bar"></span>
+  <span class="bar"></span>
+</button>
+    </div>
+  </header>
+
+  <!-- ============================================
+       INQUIRY FORM
+       This page is meant to be linked directly (e.g. in your
+       Instagram bio) — it works fully on its own.
+  ============================================ -->
+  <section id="inquiry-form" style="padding-top: 90px;">
+    <div class="wrap">
+      <div class="inquiry-head">
+        <div class="eyebrow">Get In Touch</div>
+        <h2>Let's Build Your Bar</h2>
+        <p>Tell us about your event and we'll follow up with pricing and package options.</p>
+      </div>
+
+      <!--
+        NOTE FOR SETUP:
+        This form has no backend yet — right now, submitting it won't send an email.
+        Easiest ways to connect it:
+          1. Formspree (formspree.io) — free tier, change the form "action" below
+             to your Formspree endpoint, keep method="POST".
+          2. Netlify Forms — if you host on Netlify, add the attribute
+             netlify to the <form> tag and it works automatically.
+      -->
+      <form class="inquiry" action="#" method="POST">
+
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone">
+          </div>
+          <div class="field">
+            <label for="event_date">Event Date</label>
+            <input type="date" id="event_date" name="event_date">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="event_type">Event Type</label>
+            <select id="event_type" name="event_type">
+              <option value="">Select one</option>
+              <option value="wedding">Wedding</option>
+              <option value="corporate">Corporate Event</option>
+              <option value="private">Private Party</option>
+              <option value="brand">Brand Activation / Media Shoot</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="guests">Estimated Guest Count</label>
+            <input type="number" id="guests" name="guests" min="1">
+          </div>
+        </div>
+
+        <div class="form-row single">
+          <div class="field">
+            <label for="location">Event Location (City / Venue)</label>
+            <input type="text" id="location" name="location">
+          </div>
+        </div>
+
+        <div class="form-row single">
+          <div class="field">
+            <label>Services You're Interested In</label>
+            <div class="checks">
+              <label class="check-item"><input type="checkbox" name="service_bartending"> Mobile Bartending</label>
+              <label class="check-item"><input type="checkbox" name="service_media"> Media & Content</label>
+              <label class="check-item"><input type="checkbox" name="service_both"> Both</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row single special-request">
+          <div class="field">
+            <label for="special_request">Special Request</label>
+            <textarea id="special_request" name="special_request" placeholder="Signature cocktail ideas, dietary restrictions, must-have shots for the video, theme details — anything we should know."></textarea>
+            <span class="hint">This is the field to flag anything that makes your event yours.</span>
+          </div>
+        </div>
+
+        <div class="submit-row">
+          <button type="submit" class="btn btn-primary">Send Inquiry</button>
+          <span class="submit-note">We typically reply within 1–2 business days.</span>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER — shared across every page
+  ============================================ -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img src="../images/dead-lucky-logo.png" alt="Dead Lucky — Loaded Fate, Choose Wisely">
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">Home</a>
+          <a href="../html/event-inquiry.html">Event Inquiry</a>
+          <!-- <a href="event-gallery.html">Event Gallery</a> -->
+          <!-- <a href="about-us.html">About Us</a> -->
+          <a href="../html/faqs.html">FAQs</a>
+          <a href="https://www.instagram.com/deadluckyco/" target="_blank" rel="noopener">Instagram</a>
+          <a href="mailto:hello@deadluckyco.com">hello@deadluckyco.com</a>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Dead Lucky. All rights reserved.</div>
+    </div>
+  </footer>
+<script src="../js/menu.js"></script>
+
+</body>
+</html>
